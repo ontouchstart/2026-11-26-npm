@@ -1,0 +1,6 @@
+services:
+  npm:
+    build:
+      context: .
+      dockerfile: npm.dockerfile
+
